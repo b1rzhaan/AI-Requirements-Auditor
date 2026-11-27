@@ -1,0 +1,5 @@
+* text=auto
+
+# Preserve the organizer's byte-identical audit input on every platform.
+docs/requirements.md -text
+CASE.md -text

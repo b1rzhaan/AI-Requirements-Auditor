@@ -1,0 +1,235 @@
+{
+  "development": [
+    "dispatch.md",
+    "catalog.md",
+    "reconciliation.md",
+    "activation.md"
+  ],
+  "holdout": {
+    "session.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7
+      ],
+      "findings": [
+        {
+          "id": "idle-session",
+          "kinds": [
+            "contradiction"
+          ],
+          "lines": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "settlement.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7
+      ],
+      "findings": [
+        {
+          "id": "checksum-quarantine",
+          "kinds": [
+            "contradiction"
+          ],
+          "lines": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "retention.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7
+      ],
+      "findings": [
+        {
+          "id": "archive-window",
+          "kinds": [
+            "contradiction"
+          ],
+          "lines": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "speed-wording",
+          "kinds": [
+            "unverifiable",
+            "ambiguity",
+            "incomplete"
+          ],
+          "lines": [
+            7
+          ]
+        }
+      ]
+    },
+    "invoice_schema.md": {
+      "requirement_lines": [
+        5,
+        7,
+        13
+      ],
+      "findings": [
+        {
+          "id": "invoice-type",
+          "kinds": [
+            "api_inconsistency",
+            "contradiction"
+          ],
+          "lines": [
+            13,
+            16
+          ]
+        }
+      ]
+    },
+    "appeal_status.md": {
+      "requirement_lines": [
+        5,
+        9,
+        13
+      ],
+      "findings": [
+        {
+          "id": "appeal-code",
+          "kinds": [
+            "api_inconsistency",
+            "contradiction",
+            "ambiguity"
+          ],
+          "lines": [
+            7,
+            9
+          ]
+        }
+      ]
+    },
+    "ledger.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7
+      ],
+      "findings": [
+        {
+          "id": "repeat-posting",
+          "kinds": [
+            "contradiction"
+          ],
+          "lines": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "renewal.md": {
+      "requirement_lines": [
+        5,
+        7,
+        9
+      ],
+      "findings": [
+        {
+          "id": "safe-method-write",
+          "kinds": [
+            "api_inconsistency",
+            "contradiction"
+          ],
+          "lines": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    "routing_control.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7
+      ],
+      "findings": []
+    },
+    "catalog_control.md": {
+      "requirement_lines": [
+        5,
+        7,
+        9
+      ],
+      "findings": []
+    },
+    "approvals.md": {
+      "requirement_lines": [
+        5,
+        6,
+        10,
+        12
+      ],
+      "findings": [
+        {
+          "id": "received-reservation",
+          "kinds": [
+            "contradiction",
+            "api_inconsistency"
+          ],
+          "lines": [
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    "exports.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7
+      ],
+      "findings": [
+        {
+          "id": "unauthorized-export",
+          "kinds": [
+            "contradiction",
+            "api_inconsistency"
+          ],
+          "lines": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "export-deadline",
+          "kinds": [
+            "unverifiable",
+            "ambiguity",
+            "incomplete"
+          ],
+          "lines": [
+            7
+          ]
+        }
+      ]
+    },
+    "closure_control.md": {
+      "requirement_lines": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "findings": []
+    }
+  }
+}

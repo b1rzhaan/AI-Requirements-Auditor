@@ -1,0 +1,49 @@
+{
+  "holdout": {
+    "refund_status.md": {
+      "findings": [
+        {
+          "id": "refund-response-code",
+          "kinds": [
+            "api_inconsistency",
+            "contradiction",
+            "ambiguity"
+          ],
+          "lines": [
+            7,
+            9
+          ]
+        }
+      ]
+    },
+    "receipt_timing.md": {
+      "findings": [
+        {
+          "id": "signature-duration",
+          "kinds": [
+            "unverifiable",
+            "ambiguity",
+            "incomplete"
+          ],
+          "lines": [
+            5
+          ]
+        },
+        {
+          "id": "receipt-duration",
+          "kinds": [
+            "unverifiable",
+            "ambiguity",
+            "incomplete"
+          ],
+          "lines": [
+            6
+          ]
+        }
+      ]
+    },
+    "channel_control.md": {
+      "findings": []
+    }
+  }
+}

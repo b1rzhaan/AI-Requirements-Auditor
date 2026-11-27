@@ -1,0 +1,7 @@
+{
+  "dispatch.md": [
+    {"id": "dispatch-delay", "kinds": ["contradiction"], "lines": [5, 6]},
+    {"id": "dispatch-mutating-read", "kinds": ["api_inconsistency", "contradiction"], "lines": [11, 13]}
+  ],
+  "catalog.md": []
+}
